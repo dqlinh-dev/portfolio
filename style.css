@@ -6,7 +6,9 @@ section[id] {
   scroll-margin-top: 80px;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -26,11 +28,20 @@ img {
   object-fit: cover;
 }
 
-h1, h2, h3, p, ul, ol, dl, dd, figure {
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
   margin: 0;
 }
 
-ul, ol {
+ul,
+ol {
   padding: 0;
   list-style: none;
 }
@@ -39,12 +50,17 @@ a {
   color: inherit;
 }
 
-button, input, textarea {
+button,
+input,
+textarea {
   font: inherit;
   color: inherit;
 }
 
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
   outline: 2px solid #c8431f;
 }
 
@@ -69,89 +85,233 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   margin: 0 auto;
 }
 
-.kyluong, .tieudekhuvuc, h1, .vaitro, .daunhomkynang h3, .tenduan, .tieudechitiet, .noidungmoc h3, .tenchantrang {
+.kyluong,
+.tieudekhuvuc,
+h1,
+.vaitro,
+.daunhomkynang h3,
+.tenduan,
+.tieudechitiet,
+.noidungmoc h3,
+.tenchantrang {
   font-family: "Playfair Display", "Times New Roman", serif;
 }
 
-#nutchuyennen, .nhanchiso, #trangchu dl dt, figcaption, .sodiemmanh, .mucdokynang, .nhomthe, .nguonthe, .danhsachcongnghe li, .cotthoigian span:first-child, .loaimoc, .nhankenh, #nutvedautrang, .chisomuc, .tieudephukhoi, .manhom, .nhomdialog, .tieudecuoi {
+#nutchuyennen,
+.nhanchiso,
+#trangchu dl dt,
+figcaption,
+.sodiemmanh,
+.mucdokynang,
+.nhomthe,
+.nguonthe,
+.danhsachcongnghe li,
+.cotthoigian span:first-child,
+.loaimoc,
+.nhankenh,
+#nutvedautrang,
+.chisomuc,
+.tieudephukhoi,
+.manhom,
+.nhomdialog,
+.tieudecuoi {
   font-family: "JetBrains Mono", Consolas, monospace;
 }
 
-.chisomuc, .tieudephukhoi, .manhom, .nhomthe, .nhomdialog, .tieudecuoi {
+.chisomuc,
+.tieudephukhoi,
+.manhom,
+.nhomthe,
+.nhomdialog,
+.tieudecuoi {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #c8431f;
 }
 
-.nhanchiso, .motahero, #trangchu dl dt, .doangioithieu, .odiemmanh p, .chuthichtudanhgia, .minhchungkynang, .motaduan, .nguonthe, .chitietnammuctieu dd, .motamoc, .loimoilienhe, .nhankenh, .dongnam, .danhsachlienketcuoi, .danhsachnguon {
+.nhanchiso,
+.motahero,
+#trangchu dl dt,
+.doangioithieu,
+.odiemmanh p,
+.minhchungkynang,
+.motaduan,
+.nguonthe,
+.chitietnammuctieu dd,
+.motamoc,
+.loimoilienhe,
+.nhankenh,
+.dongnam,
+.danhsachlienketcuoi,
+.danhsachnguon {
   color: #58534a;
 }
 
-.nut, .nutloc, .nutdongdialog, #nutmenumobile, #nutchuyennen, #nutvedautrang, .nhomnhap input, .nhomnhap textarea {
+.nut,
+.nutloc,
+.nutdongdialog,
+#nutmenumobile,
+#nutchuyennen,
+#nutvedautrang,
+.nhomnhap input,
+.nhomnhap textarea {
   border-radius: 2px;
 }
 
-.nutvien, .nutloc, .nutdongdialog, #nutmenumobile, #nutchuyennen {
+.nutvien,
+.nutloc,
+.nutdongdialog,
+#nutmenumobile,
+#nutchuyennen {
   background: transparent;
 }
 
-.khoihocvan, .khoidiemmanh, .nhomkynang, .theduan, #bieumaulienhe {
+.khoihocvan,
+.khoidiemmanh,
+.nhomkynang,
+.theduan,
+#bieumaulienhe {
   border: 1px solid #d4ccbd;
   background: #fbf9f5;
 }
 
-.khunghinhhero, .khunganhduan, .khunganhdialog, .khunganhmoc {
+.khunghinhhero,
+.khunganhduan,
+.khunganhdialog,
+.khunganhmoc {
   overflow: hidden;
   border: 1px solid #d4ccbd;
   background: #ede7db;
 }
 
-#gioithieu article, #gioithieu aside, .danhsachdiemmanh, .danhsachkynang, .chitietnammuctieu, .kenhlienhe, #bieumaulienhe, .nhomnhap, .danhsachlienketcuoi, .danhsachnguon, .noidungtheduan, .khungnoidungdialog, .thandialog, .cotthoigian {
+#gioithieu article,
+#gioithieu aside,
+.danhsachdiemmanh,
+.danhsachkynang,
+.chitietnammuctieu,
+.kenhlienhe,
+#bieumaulienhe,
+.nhomnhap,
+.danhsachlienketcuoi,
+.danhsachnguon,
+.noidungtheduan,
+.khungnoidungdialog,
+.thandialog,
+.cotthoigian {
   display: flex;
   flex-direction: column;
 }
 
-.hangdautrang, #thanhmenu ul, .cumthaotacdau, .daukhuvucngang, .cumhanhdonghero, .hangtrenkynang, #bolocduan, .hangnhomduan, .danhsachcongnghe, .cuoitheduan, .daudialog, .cuoidialog {
+.hangdautrang,
+#thanhmenu ul,
+.cumthaotacdau,
+.daukhuvucngang,
+.cumhanhdonghero,
+.hangtrenkynang,
+#bolocduan,
+.hangnhomduan,
+.danhsachcongnghe,
+.cuoitheduan,
+.daudialog,
+.cuoidialog {
   display: flex;
 }
 
-.luoihero, #trangchu dl, .luoigioithieu, .danhsachchuan li, .odiemmanh, .luoikynang, .thanhnac, #danhsachduan, .thongtinphudialog, .mocthoigian, .moccoanh, .luoilienhe, .luoichantrang {
+.luoihero,
+#trangchu dl,
+.luoigioithieu,
+.danhsachchuan li,
+.odiemmanh,
+.luoikynang,
+.thanhnac,
+#danhsachduan,
+.thongtinphudialog,
+.mocthoigian,
+.moccoanh,
+.luoilienhe,
+.luoichantrang {
   display: grid;
 }
 
-.daukhuvucngang, .cumhanhdonghero, .hangtrenkynang, #bolocduan, .danhsachcongnghe, .cuoitheduan, .cuoidialog {
+.daukhuvucngang,
+.cumhanhdonghero,
+.hangtrenkynang,
+#bolocduan,
+.danhsachcongnghe,
+.cuoitheduan,
+.cuoidialog {
   flex-wrap: wrap;
 }
 
-.hangdautrang, .daukhuvucngang, .hangtrenkynang, .noidungtheduan, .hangnhomduan, .daudialog {
+.hangdautrang,
+.daukhuvucngang,
+.hangtrenkynang,
+.noidungtheduan,
+.hangnhomduan,
+.daudialog {
   justify-content: space-between;
 }
 
-.nut, #nutchuyennen, #nutmenumobile, .nutloc, .nutdongdialog, #nutvedautrang {
+.nut,
+#nutchuyennen,
+#nutmenumobile,
+.nutloc,
+.nutdongdialog,
+#nutvedautrang {
   cursor: pointer;
 }
 
-#nutchuyennen, .nac, .nutloc, .danhsachcongnghe li, .nutdongdialog, .nhomnhap input, .nhomnhap textarea {
+#nutchuyennen,
+.nac,
+.nutloc,
+.danhsachcongnghe li,
+.nutdongdialog,
+.nhomnhap input,
+.nhomnhap textarea {
   border: 1px solid #d4ccbd;
 }
 
-#nutmenumobile, #trangchu figure, .sodiemmanh, .khungnoidungdialog, #nutvedautrang {
+#nutmenumobile,
+#trangchu figure,
+.sodiemmanh,
+.khungnoidungdialog,
+#nutvedautrang {
   border: 1px solid #181715;
 }
 
-.khuvuc, #trangchu dl, .cuoitheduan, .cuoidialog, .danhsachkenh {
+.khuvuc,
+#trangchu dl,
+.cuoitheduan,
+.cuoidialog,
+.danhsachkenh {
   border-top: 1px solid #d4ccbd;
 }
 
-body>header, .tieudephukhoi, .okynang, .daudialog, .mocthoigian, .kenhlienhe {
+body>header,
+.tieudephukhoi,
+.okynang,
+.daudialog,
+.mocthoigian,
+.kenhlienhe {
   border-bottom: 1px solid #d4ccbd;
 }
 
-.kyluong, .vaitro span, figcaption, .doanchuhoalon::first-letter, .mucdokynang, .loaimoc, .donvimoc, .batbuoc, .theduan:hover .tenduan, .kenhlienhe a:hover {
+.kyluong,
+.vaitro span,
+figcaption,
+.doanchuhoalon::first-letter,
+.mucdokynang,
+.loaimoc,
+.donvimoc,
+.batbuoc,
+.theduan:hover .tenduan,
+.kenhlienhe a:hover {
   color: #c8431f;
 }
 
-.nut, .nutdongdialog, .sodiemmanh {
+.nut,
+.nutdongdialog,
+.sodiemmanh {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -166,7 +326,10 @@ body>header, .tieudephukhoi, .okynang, .daudialog, .mocthoigian, .kenhlienhe {
   transition: background-color 0.24s, color 0.24s, border-color 0.24s, transform 0.24s;
 }
 
-.nutchinh, .nutnhodau:hover, .odiemmuctieu .sodiemmanh, #nutvedautrang:hover {
+.nutchinh,
+.nutnhodau:hover,
+.odiemmuctieu .sodiemmanh,
+#nutvedautrang:hover {
   background: #c8431f;
   color: #fbf9f5;
   border-color: #c8431f;
@@ -178,7 +341,10 @@ body>header, .tieudephukhoi, .okynang, .daudialog, .mocthoigian, .kenhlienhe {
   transform: translateY(-2px);
 }
 
-.nutvien, .nutloc:hover, .nhomnhap input:focus, .nhomnhap textarea:focus {
+.nutvien,
+.nutloc:hover,
+.nhomnhap input:focus,
+.nhomnhap textarea:focus {
   border-color: #181715;
 }
 
@@ -254,11 +420,13 @@ body>header {
   transition: transform 0.24s;
 }
 
-.mucmenu:hover, .mucmenu:focus {
+.mucmenu:hover,
+.mucmenu:focus {
   color: #181715;
 }
 
-.mucmenu:hover::after, .mucmenu:focus::after {
+.mucmenu:hover::after,
+.mucmenu:focus::after {
   transform: scaleX(1);
 }
 
@@ -276,7 +444,8 @@ body>header {
   transition: border-color 0.24s, background-color 0.24s;
 }
 
-#nutchuyennen:hover, .nutdongdialog:hover {
+#nutchuyennen:hover,
+.nutdongdialog:hover {
   border-color: #181715;
   background: #ede7db;
 }
@@ -311,7 +480,9 @@ body.toi #nutchuyennen::after {
   height: 14px;
 }
 
-.vachmenu, .vachmenu::before, .vachmenu::after {
+.vachmenu,
+.vachmenu::before,
+.vachmenu::after {
   content: "";
   position: absolute;
   left: 0;
@@ -435,7 +606,8 @@ h1 {
   margin: 0 0 0.25rem;
 }
 
-#trangchu dl dd, .nhomnhap label {
+#trangchu dl dd,
+.nhomnhap label {
   font-size: 0.9rem;
   font-weight: 600;
 }
@@ -482,7 +654,8 @@ figcaption {
   gap: 1.5rem;
 }
 
-.khoihocvan, .khoidiemmanh {
+.khoihocvan,
+.khoidiemmanh {
   padding: 1.4rem;
 }
 
@@ -505,11 +678,13 @@ figcaption {
   font-weight: 500;
 }
 
-.danhsachchuan li span:last-child, .kenhlienhe a {
+.danhsachchuan li span:last-child,
+.kenhlienhe a {
   font-weight: 600;
 }
 
-.danhsachdiemmanh, .chitietnammuctieu {
+.danhsachdiemmanh,
+.chitietnammuctieu {
   gap: 0.95rem;
 }
 
@@ -529,13 +704,6 @@ figcaption {
   margin: 0.15rem 0 0;
 }
 
-.chuthichtudanhgia {
-  max-width: 420px;
-  font-size: 0.88rem;
-  border-left: 3px solid #c8431f;
-  padding: 0 0 0 0.9rem;
-}
-
 .luoikynang {
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
@@ -551,7 +719,8 @@ figcaption {
   border-bottom: 1px solid #181715;
 }
 
-.manhom, .nhomdialog {
+.manhom,
+.nhomdialog {
   display: block;
   font-size: 0.75rem;
   margin: 0 0 0.25rem;
@@ -570,7 +739,8 @@ figcaption {
   padding: 0 0 1.15rem;
 }
 
-.danhsachchuan li:last-child, .okynang:last-child {
+.danhsachchuan li:last-child,
+.okynang:last-child {
   border-bottom: none;
 }
 
@@ -613,7 +783,8 @@ figcaption {
   border-color: #181715;
 }
 
-.minhchungkynang, .dongnam {
+.minhchungkynang,
+.dongnam {
   font-size: 0.88rem;
 }
 
@@ -648,7 +819,8 @@ figcaption {
   transform: translateY(-3px);
 }
 
-.theduan.an, .goichitiet {
+.theduan.an,
+.goichitiet {
   display: none;
 }
 
@@ -680,7 +852,8 @@ figcaption {
   margin: 0 0 0.55rem;
 }
 
-.nhomthe, .nguonthe {
+.nhomthe,
+.nguonthe {
   font-size: 0.74rem;
 }
 
@@ -890,14 +1063,16 @@ ol {
   gap: 0.38rem;
 }
 
-.nhomnhap input, .nhomnhap textarea {
+.nhomnhap input,
+.nhomnhap textarea {
   padding: 0.72rem 0.85rem;
   background: #f6f3ec;
   transition: border-color 0.24s;
 }
 
 
-.nhomnhap input.oloi, .nhomnhap textarea.oloi {
+.nhomnhap input.oloi,
+.nhomnhap textarea.oloi {
   border-color: #b92b1c;
 }
 
@@ -948,12 +1123,14 @@ body>footer {
   margin: 0 0 0.75rem;
 }
 
-.danhsachlienketcuoi, .danhsachnguon {
+.danhsachlienketcuoi,
+.danhsachnguon {
   gap: 0.45rem;
   font-size: 0.88rem;
 }
 
-.danhsachlienketcuoi a:hover, .danhsachnguon a:hover {
+.danhsachlienketcuoi a:hover,
+.danhsachnguon a:hover {
   color: #181715;
   text-decoration: underline;
 }
@@ -982,50 +1159,143 @@ body.toi {
   color: #f2eee6;
 }
 
-body.toi .chisomuc, body.toi .tieudephukhoi, body.toi .manhom, body.toi .nhomthe, body.toi .nhomdialog, body.toi .tieudecuoi, body.toi .kyluong, body.toi .vaitro span, body.toi figcaption, body.toi .mucdokynang, body.toi .donvimoc, body.toi .batbuoc, body.toi .loaimoc, body.toi .theduan:hover .tenduan, body.toi .kenhlienhe a:hover {
+body.toi .chisomuc,
+body.toi .tieudephukhoi,
+body.toi .manhom,
+body.toi .nhomthe,
+body.toi .nhomdialog,
+body.toi .tieudecuoi,
+body.toi .kyluong,
+body.toi .vaitro span,
+body.toi figcaption,
+body.toi .mucdokynang,
+body.toi .donvimoc,
+body.toi .batbuoc,
+body.toi .loaimoc,
+body.toi .theduan:hover .tenduan,
+body.toi .kenhlienhe a:hover {
   color: #ec6b43;
 }
 
-body.toi .nhanchiso, body.toi .motahero, body.toi #trangchu dl dt, body.toi .doangioithieu, body.toi .odiemmanh p, body.toi .chuthichtudanhgia, body.toi .minhchungkynang, body.toi .motaduan, body.toi .nguonthe, body.toi .chitietnammuctieu dd, body.toi .motamoc, body.toi .loimoilienhe, body.toi .nhankenh, body.toi .dongnam, body.toi .danhsachlienketcuoi, body.toi .danhsachnguon, body.toi .mucmenu, body.toi .danhsachchuan li span:first-child {
+body.toi .nhanchiso,
+body.toi .motahero,
+body.toi #trangchu dl dt,
+body.toi .doangioithieu,
+body.toi .odiemmanh p,
+body.toi .minhchungkynang,
+body.toi .motaduan,
+body.toi .nguonthe,
+body.toi .chitietnammuctieu dd,
+body.toi .motamoc,
+body.toi .loimoilienhe,
+body.toi .nhankenh,
+body.toi .dongnam,
+body.toi .danhsachlienketcuoi,
+body.toi .danhsachnguon,
+body.toi .mucmenu,
+body.toi .danhsachchuan li span:first-child {
   color: #aca598;
 }
 
-body.toi .mucmenu:hover, body.toi .mucmenu:focus, body.toi .danhsachlienketcuoi a:hover, body.toi .danhsachnguon a:hover {
+body.toi .mucmenu:hover,
+body.toi .mucmenu:focus,
+body.toi .danhsachlienketcuoi a:hover,
+body.toi .danhsachnguon a:hover {
   color: #f2eee6;
 }
 
-body.toi .khoihocvan, body.toi .khoidiemmanh, body.toi .nhomkynang, body.toi .theduan, body.toi #bieumaulienhe, body.toi .khungnoidungdialog {
+body.toi .khoihocvan,
+body.toi .khoidiemmanh,
+body.toi .nhomkynang,
+body.toi .theduan,
+body.toi #bieumaulienhe,
+body.toi .khungnoidungdialog {
   background: #22211e;
 }
 
-body.toi>header, body.toi>footer, body.toi .khunghinhhero, body.toi .khunganhduan, body.toi .khunganhdialog, body.toi .khunganhmoc, body.toi .thongtinphudialog, body.toi .cuoidialog {
+body.toi>header,
+body.toi>footer,
+body.toi .khunghinhhero,
+body.toi .khunganhduan,
+body.toi .khunganhdialog,
+body.toi .khunganhmoc,
+body.toi .thongtinphudialog,
+body.toi .cuoidialog {
   background: #1b1b18;
 }
 
-body.toi #nutchuyennen:hover, body.toi .nutdongdialog:hover {
+body.toi #nutchuyennen:hover,
+body.toi .nutdongdialog:hover {
   background: #2c2b27;
   border-color: #e4ded2;
 }
 
-body.toi>header, body.toi>footer, body.toi .khoihocvan, body.toi .khoidiemmanh, body.toi .nhomkynang, body.toi .theduan, body.toi #bieumaulienhe, body.toi .khunghinhhero, body.toi .khunganhduan, body.toi .khunganhdialog, body.toi .khunganhmoc, body.toi .cuoidialog, body.toi .khuvuc, body.toi #trangchu dl, body.toi .tieudephukhoi, body.toi .danhsachchuan li, body.toi .okynang, body.toi .cuoitheduan, body.toi .mocthoigian, body.toi .danhsachkenh, body.toi .kenhlienhe, body.toi .daudialog, body.toi #nutchuyennen, body.toi .nutloc, body.toi .nutdongdialog, body.toi .nac, body.toi .danhsachcongnghe li, body.toi .nhomnhap input, body.toi .nhomnhap textarea {
+body.toi>header,
+body.toi>footer,
+body.toi .khoihocvan,
+body.toi .khoidiemmanh,
+body.toi .nhomkynang,
+body.toi .theduan,
+body.toi #bieumaulienhe,
+body.toi .khunghinhhero,
+body.toi .khunganhduan,
+body.toi .khunganhdialog,
+body.toi .khunganhmoc,
+body.toi .cuoidialog,
+body.toi .khuvuc,
+body.toi #trangchu dl,
+body.toi .tieudephukhoi,
+body.toi .danhsachchuan li,
+body.toi .okynang,
+body.toi .cuoitheduan,
+body.toi .mocthoigian,
+body.toi .danhsachkenh,
+body.toi .kenhlienhe,
+body.toi .daudialog,
+body.toi #nutchuyennen,
+body.toi .nutloc,
+body.toi .nutdongdialog,
+body.toi .nac,
+body.toi .danhsachcongnghe li,
+body.toi .nhomnhap input,
+body.toi .nhomnhap textarea {
   border-color: #32302b;
 }
 
-body.toi .daunhomkynang, body.toi ol, body.toi .nutvien, body.toi #nutmenumobile, body.toi .sodiemmanh, body.toi .theduan:hover, body.toi .nutloc:hover, body.toi .nhomnhap input:focus, body.toi .nhomnhap textarea:focus, body.toi .khungnoidungdialog {
+body.toi .daunhomkynang,
+body.toi ol,
+body.toi .nutvien,
+body.toi #nutmenumobile,
+body.toi .sodiemmanh,
+body.toi .theduan:hover,
+body.toi .nutloc:hover,
+body.toi .nhomnhap input:focus,
+body.toi .nhomnhap textarea:focus,
+body.toi .khungnoidungdialog {
   border-color: #e4ded2;
 }
 
-body.toi .nac, body.toi .danhsachcongnghe li, body.toi .nhomnhap input, body.toi .nhomnhap textarea {
+body.toi .nac,
+body.toi .danhsachcongnghe li,
+body.toi .nhomnhap input,
+body.toi .nhomnhap textarea {
   background: #121210;
 }
 
-body.toi .nac.dat, body.toi .nutloc.dangchon, body.toi .nutnhodau, body.toi #nutvedautrang, body.toi .nutvien:hover {
+body.toi .nac.dat,
+body.toi .nutloc.dangchon,
+body.toi .nutnhodau,
+body.toi #nutvedautrang,
+body.toi .nutvien:hover {
   background: #e4ded2;
   border-color: #e4ded2;
   color: #121210;
 }
 
-body.toi .nutchinh, body.toi .odiemmuctieu .sodiemmanh, body.toi .nutnhodau:hover, body.toi #nutvedautrang:hover {
+body.toi .nutchinh,
+body.toi .odiemmuctieu .sodiemmanh,
+body.toi .nutnhodau:hover,
+body.toi #nutvedautrang:hover {
   background: #ec6b43;
   border-color: #ec6b43;
   color: #121210;
@@ -1040,7 +1310,8 @@ body.toi .loinhap {
   color: #ff7e70;
 }
 
-body.toi .nhomnhap input.oloi, body.toi .nhomnhap textarea.oloi {
+body.toi .nhomnhap input.oloi,
+body.toi .nhomnhap textarea.oloi {
   border-color: #ff7e70;
 }
 
@@ -1050,7 +1321,8 @@ body.toi #thongbaothanhcong {
   color: #6bd097;
 }
 
-body.toi .loaimoc, body.toi .chuthichtudanhgia, body.toi .thongtinphudialog {
+body.toi .loaimoc,
+body.toi .thongtinphudialog {
   border-color: #ec6b43;
 }
 
@@ -1066,7 +1338,12 @@ body.toi .icongiaodien {
 
 @media (max-width: 960px) {
 
-  .luoihero, .luoigioithieu, .luoikynang, .luoilienhe, .luoichantrang, .moccoanh {
+  .luoihero,
+  .luoigioithieu,
+  .luoikynang,
+  .luoilienhe,
+  .luoichantrang,
+  .moccoanh {
     grid-template-columns: 1fr;
   }
 
@@ -1168,15 +1445,21 @@ body.toi .icongiaodien {
     font-size: 1.18rem;
   }
 
-  .tenlogo, #nutchuyennen::after, #nutvedautrang span:last-child {
+  .tenlogo,
+  #nutchuyennen::after,
+  #nutvedautrang span:last-child {
     display: none;
   }
 
-  #trangchu dl, .danhsachchuan li, #danhsachduan, .mocthoigian {
+  #trangchu dl,
+  .danhsachchuan li,
+  #danhsachduan,
+  .mocthoigian {
     grid-template-columns: 1fr;
   }
 
-  #trangchu dl, .mocthoigian {
+  #trangchu dl,
+  .mocthoigian {
     gap: 0.85rem;
   }
 

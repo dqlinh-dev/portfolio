@@ -21,7 +21,7 @@ function batTatMenu(dong) {
   $("nutmenumobile").classList.toggle("damomenu", mo);
 }
 
-// 3. Lọc dự án theo nhóm (ẩn/hiện thẻ tĩnh bằng CSS class)
+// 3. Lọc dự án theo nhóm 
 function locDuAn(nhom) {
   document.querySelectorAll(".nutloc").forEach((nut) => {
     nut.classList.toggle("dangchon", nut.getAttribute("data-nhom") === nhom);
