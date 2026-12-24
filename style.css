@@ -1,0 +1,1198 @@
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f3ec;
+  color: #181715;
+  font-family: "Be Vietnam Pro", "Segoe UI", sans-serif;
+  line-height: 1.65;
+  transition: background-color 0.24s, color 0.24s;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1, h2, h3, p, ul, ol, dl, dd, figure {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button, input, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid #c8431f;
+}
+
+.boquamenu {
+  position: absolute;
+  left: -9999px;
+  top: 12px;
+  background: #181715;
+  color: #f6f3ec;
+  padding: 10px 16px;
+  font-weight: 600;
+  z-index: 999;
+}
+
+.boquamenu:focus {
+  left: 12px;
+}
+
+.khungbao {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.kyluong, .tieudekhuvuc, h1, .vaitro, .daunhomkynang h3, .tenduan, .tieudechitiet, .noidungmoc h3, .tenchantrang {
+  font-family: "Playfair Display", "Times New Roman", serif;
+}
+
+#nutchuyennen, .nhanchiso, #trangchu dl dt, figcaption, .sodiemmanh, .mucdokynang, .nhomthe, .nguonthe, .danhsachcongnghe li, .cotthoigian span:first-child, .loaimoc, .nhankenh, #nutvedautrang, .chisomuc, .tieudephukhoi, .manhom, .nhomdialog, .tieudecuoi {
+  font-family: "JetBrains Mono", Consolas, monospace;
+}
+
+.chisomuc, .tieudephukhoi, .manhom, .nhomthe, .nhomdialog, .tieudecuoi {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #c8431f;
+}
+
+.nhanchiso, .motahero, #trangchu dl dt, .doangioithieu, .odiemmanh p, .chuthichtudanhgia, .minhchungkynang, .motaduan, .nguonthe, .chitietnammuctieu dd, .motamoc, .loimoilienhe, .nhankenh, .dongnam, .danhsachlienketcuoi, .danhsachnguon {
+  color: #58534a;
+}
+
+.nut, .nutloc, .nutdongdialog, #nutmenumobile, #nutchuyennen, #nutvedautrang, .nhomnhap input, .nhomnhap textarea {
+  border-radius: 2px;
+}
+
+.nutvien, .nutloc, .nutdongdialog, #nutmenumobile, #nutchuyennen {
+  background: transparent;
+}
+
+.khoihocvan, .khoidiemmanh, .nhomkynang, .theduan, #bieumaulienhe {
+  border: 1px solid #d4ccbd;
+  background: #fbf9f5;
+}
+
+.khunghinhhero, .khunganhduan, .khunganhdialog, .khunganhmoc {
+  overflow: hidden;
+  border: 1px solid #d4ccbd;
+  background: #ede7db;
+}
+
+#gioithieu article, #gioithieu aside, .danhsachdiemmanh, .danhsachkynang, .chitietnammuctieu, .kenhlienhe, #bieumaulienhe, .nhomnhap, .danhsachlienketcuoi, .danhsachnguon, .noidungtheduan, .khungnoidungdialog, .thandialog, .cotthoigian {
+  display: flex;
+  flex-direction: column;
+}
+
+.hangdautrang, #thanhmenu ul, .cumthaotacdau, .daukhuvucngang, .cumhanhdonghero, .hangtrenkynang, #bolocduan, .hangnhomduan, .danhsachcongnghe, .cuoitheduan, .daudialog, .cuoidialog {
+  display: flex;
+}
+
+.luoihero, #trangchu dl, .luoigioithieu, .danhsachchuan li, .odiemmanh, .luoikynang, .thanhnac, #danhsachduan, .thongtinphudialog, .mocthoigian, .moccoanh, .luoilienhe, .luoichantrang {
+  display: grid;
+}
+
+.daukhuvucngang, .cumhanhdonghero, .hangtrenkynang, #bolocduan, .danhsachcongnghe, .cuoitheduan, .cuoidialog {
+  flex-wrap: wrap;
+}
+
+.hangdautrang, .daukhuvucngang, .hangtrenkynang, .noidungtheduan, .hangnhomduan, .daudialog {
+  justify-content: space-between;
+}
+
+.nut, #nutchuyennen, #nutmenumobile, .nutloc, .nutdongdialog, #nutvedautrang {
+  cursor: pointer;
+}
+
+#nutchuyennen, .nac, .nutloc, .danhsachcongnghe li, .nutdongdialog, .nhomnhap input, .nhomnhap textarea {
+  border: 1px solid #d4ccbd;
+}
+
+#nutmenumobile, #trangchu figure, .sodiemmanh, .khungnoidungdialog, #nutvedautrang {
+  border: 1px solid #181715;
+}
+
+.khuvuc, #trangchu dl, .cuoitheduan, .cuoidialog, .danhsachkenh {
+  border-top: 1px solid #d4ccbd;
+}
+
+body>header, .tieudephukhoi, .okynang, .daudialog, .mocthoigian, .kenhlienhe {
+  border-bottom: 1px solid #d4ccbd;
+}
+
+.kyluong, .vaitro span, figcaption, .doanchuhoalon::first-letter, .mucdokynang, .loaimoc, .donvimoc, .batbuoc, .theduan:hover .tenduan, .kenhlienhe a:hover {
+  color: #c8431f;
+}
+
+.nut, .nutdongdialog, .sodiemmanh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nut {
+  padding: 0.78rem 1.4rem;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background-color 0.24s, color 0.24s, border-color 0.24s, transform 0.24s;
+}
+
+.nutchinh, .nutnhodau:hover, .odiemmuctieu .sodiemmanh, #nutvedautrang:hover {
+  background: #c8431f;
+  color: #fbf9f5;
+  border-color: #c8431f;
+}
+
+.nutchinh:hover {
+  background: #9f3012;
+  border-color: #9f3012;
+  transform: translateY(-2px);
+}
+
+.nutvien, .nutloc:hover, .nhomnhap input:focus, .nhomnhap textarea:focus {
+  border-color: #181715;
+}
+
+.nutvien:hover {
+  background: #181715;
+  color: #f6f3ec;
+  transform: translateY(-2px);
+}
+
+.nutnhodau {
+  padding: 0.48rem 0.95rem;
+  font-size: 0.86rem;
+  background: #181715;
+  color: #f6f3ec;
+  border-color: #181715;
+}
+
+body>header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #f6f3ec;
+  transition: background-color 0.24s, border-color 0.24s;
+}
+
+.hangdautrang {
+  align-items: center;
+  min-height: 72px;
+}
+
+.logochu {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.kyluong {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.tenlogo {
+  font-size: 0.96rem;
+  font-weight: 600;
+}
+
+#thanhmenu ul {
+  gap: 1.65rem;
+}
+
+.mucmenu {
+  position: relative;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #58534a;
+  padding: 0.35rem 0;
+  transition: color 0.24s;
+}
+
+.mucmenu::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: #c8431f;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.24s;
+}
+
+.mucmenu:hover, .mucmenu:focus {
+  color: #181715;
+}
+
+.mucmenu:hover::after, .mucmenu:focus::after {
+  transform: scaleX(1);
+}
+
+.cumthaotacdau {
+  align-items: center;
+  gap: 0.65rem;
+}
+
+#nutchuyennen {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.46rem 0.72rem;
+  font-size: 0.78rem;
+  transition: border-color 0.24s, background-color 0.24s;
+}
+
+#nutchuyennen:hover, .nutdongdialog:hover {
+  border-color: #181715;
+  background: #ede7db;
+}
+
+.icongiaodien {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: inset -5px -3px 0 0 currentColor;
+  transform: rotate(-15deg);
+}
+
+#nutchuyennen::after {
+  content: "Tối";
+}
+
+body.toi #nutchuyennen::after {
+  content: "Sáng";
+}
+
+#nutmenumobile {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+}
+
+.khungvachmenu {
+  position: relative;
+  width: 20px;
+  height: 14px;
+}
+
+.vachmenu, .vachmenu::before, .vachmenu::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  transition: transform 0.24s;
+}
+
+.vachmenu::before {
+  top: -6px;
+}
+
+#nutmenumobile.damomenu .vachmenu {
+  background: transparent;
+}
+
+#nutmenumobile.damomenu .vachmenu::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+#nutmenumobile.damomenu .vachmenu::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.khuvuc {
+  padding: 5rem 0;
+}
+
+.daukhuvuc {
+  margin: 0 0 2.5rem;
+}
+
+.daukhuvucngang {
+  align-items: flex-end;
+  gap: 1.5rem;
+}
+
+.chisomuc {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 500;
+  margin: 0 0 0.55rem;
+}
+
+.tieudekhuvuc {
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+#trangchu {
+  padding: 3.75rem 0 4.75rem;
+}
+
+.luoihero {
+  grid-template-columns: 1.25fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.nhanchiso {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  margin: 0 0 1rem;
+}
+
+.nhanchiso::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #c8431f;
+}
+
+h1 {
+  font-size: 4.1rem;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.85rem;
+}
+
+.vaitro {
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 1.35rem;
+}
+
+.vaitro span {
+  font-style: italic;
+}
+
+.motahero {
+  max-width: 560px;
+  font-size: 1.02rem;
+  margin: 0 0 1.9rem;
+}
+
+.cumhanhdonghero {
+  gap: 0.85rem;
+  margin: 0 0 2.5rem;
+}
+
+#trangchu dl {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1.35rem 0 0;
+}
+
+#trangchu dl dt {
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.25rem;
+}
+
+#trangchu dl dd, .nhomnhap label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+#trangchu figure {
+  background: #ede7db;
+  padding: 0.85rem;
+}
+
+.khunghinhhero {
+  height: 440px;
+}
+
+figcaption {
+  padding: 0.75rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+.luoigioithieu {
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+#gioithieu article {
+  gap: 1.2rem;
+}
+
+.doanchuhoalon::first-letter {
+  float: left;
+  font-family: "Playfair Display", "Times New Roman", serif;
+  font-size: 3.3rem;
+  line-height: 0.86;
+  font-weight: 700;
+  padding: 0.12rem 0.55rem 0 0;
+}
+
+.cumtaicv {
+  margin: 0.6rem 0 0;
+}
+
+#gioithieu aside {
+  gap: 1.5rem;
+}
+
+.khoihocvan, .khoidiemmanh {
+  padding: 1.4rem;
+}
+
+.tieudephukhoi {
+  font-size: 0.8rem;
+  margin: 0 0 1rem;
+  padding: 0 0 0.6rem;
+}
+
+.danhsachchuan li {
+  grid-template-columns: 110px 1fr;
+  gap: 0.75rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed #d4ccbd;
+  font-size: 0.92rem;
+}
+
+.danhsachchuan li span:first-child {
+  color: #58534a;
+  font-weight: 500;
+}
+
+.danhsachchuan li span:last-child, .kenhlienhe a {
+  font-weight: 600;
+}
+
+.danhsachdiemmanh, .chitietnammuctieu {
+  gap: 0.95rem;
+}
+
+.odiemmanh {
+  grid-template-columns: 38px 1fr;
+  gap: 0.85rem;
+}
+
+.sodiemmanh {
+  height: 32px;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.odiemmanh p {
+  font-size: 0.88rem;
+  margin: 0.15rem 0 0;
+}
+
+.chuthichtudanhgia {
+  max-width: 420px;
+  font-size: 0.88rem;
+  border-left: 3px solid #c8431f;
+  padding: 0 0 0 0.9rem;
+}
+
+.luoikynang {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.nhomkynang {
+  padding: 1.65rem;
+}
+
+.daunhomkynang {
+  padding: 0 0 1rem;
+  margin: 0 0 1.25rem;
+  border-bottom: 1px solid #181715;
+}
+
+.manhom, .nhomdialog {
+  display: block;
+  font-size: 0.75rem;
+  margin: 0 0 0.25rem;
+}
+
+.daunhomkynang h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.danhsachkynang {
+  gap: 1.25rem;
+}
+
+.okynang {
+  padding: 0 0 1.15rem;
+}
+
+.danhsachchuan li:last-child, .okynang:last-child {
+  border-bottom: none;
+}
+
+.danhsachchuan li:last-child {
+  padding: 0.55rem 0 0;
+}
+
+.okynang:last-child {
+  padding: 0;
+}
+
+.hangtrenkynang {
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+}
+
+.tenkynang {
+  font-weight: 700;
+  font-size: 1.02rem;
+}
+
+.mucdokynang {
+  font-size: 0.78rem;
+}
+
+.thanhnac {
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.35rem;
+  margin: 0 0 0.55rem;
+}
+
+.nac {
+  height: 7px;
+  background: #f6f3ec;
+}
+
+.nac.dat {
+  background: #181715;
+  border-color: #181715;
+}
+
+.minhchungkynang, .dongnam {
+  font-size: 0.88rem;
+}
+
+#bolocduan {
+  gap: 0.5rem;
+}
+
+.nutloc {
+  padding: 0.52rem 1rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background-color 0.24s, border-color 0.24s, color 0.24s;
+}
+
+.nutloc.dangchon {
+  background: #181715;
+  border-color: #181715;
+  color: #f6f3ec;
+}
+
+#danhsachduan {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.theduan {
+  transition: border-color 0.24s, transform 0.24s;
+}
+
+.theduan:hover {
+  border-color: #181715;
+  transform: translateY(-3px);
+}
+
+.theduan.an, .goichitiet {
+  display: none;
+}
+
+#danhsachduan:not(.dangloc) .theduan:first-child {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+}
+
+.khunganhduan {
+  border-width: 0 0 1px;
+  height: 240px;
+}
+
+#danhsachduan:not(.dangloc) .theduan:first-child .khunganhduan {
+  border-width: 0 1px 0 0;
+  height: 100%;
+  min-height: 280px;
+}
+
+.noidungtheduan {
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.hangnhomduan {
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.55rem;
+}
+
+.nhomthe, .nguonthe {
+  font-size: 0.74rem;
+}
+
+.tenduan {
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 0.65rem;
+  transition: color 0.24s;
+}
+
+.motaduan {
+  font-size: 0.94rem;
+  margin: 0 0 0.9rem;
+}
+
+.vaitroduan {
+  font-size: 0.88rem;
+  margin: 0 0 0.85rem;
+}
+
+.danhsachcongnghe {
+  gap: 0.45rem;
+}
+
+.danhsachcongnghe li {
+  font-size: 0.74rem;
+  padding: 0.24rem 0.55rem;
+  background: #f6f3ec;
+}
+
+.cuoitheduan {
+  gap: 0.75rem;
+  padding: 1rem 0 0;
+}
+
+#hopthoaichitiet {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 300;
+  background: rgba(18, 18, 16, 0.74);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+#hopthoaichitiet.danghien {
+  display: flex;
+}
+
+.khungnoidungdialog {
+  width: 96%;
+  max-width: 760px;
+  max-height: 92vh;
+  background: #fbf9f5;
+  overflow: hidden;
+}
+
+.goichitiet.danghien {
+  display: flex;
+  flex-direction: column;
+  max-height: 92vh;
+  overflow: hidden;
+}
+
+.daudialog {
+  gap: 1rem;
+  padding: 1.35rem 1.5rem;
+}
+
+.tieudechitiet {
+  font-size: 1.65rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.nutdongdialog {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.thandialog {
+  padding: 1.35rem 1.5rem;
+  overflow: auto;
+  gap: 1.15rem;
+}
+
+.khunganhdialog {
+  flex-shrink: 0;
+  height: 220px;
+}
+
+.thongtinphudialog {
+  gap: 0.4rem;
+  padding: 0.9rem 1rem;
+  background: #ede7db;
+  border-left: 3px solid #c8431f;
+  font-size: 0.9rem;
+}
+
+.chitietnammuctieu dt {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin: 0 0 0.2rem;
+}
+
+.chitietnammuctieu dd {
+  font-size: 0.92rem;
+}
+
+.cuoidialog {
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1.1rem 1.5rem;
+  background: #ede7db;
+}
+
+ol {
+  border-top: 1px solid #181715;
+}
+
+.mocthoigian {
+  grid-template-columns: 185px 1fr;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.cotthoigian {
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding: 0.2rem 0 0;
+}
+
+.cotthoigian span:first-child {
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.loaimoc {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  padding: 0.18rem 0.5rem;
+  border: 1px solid #c8431f;
+}
+
+.noidungmoc h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 0.35rem;
+}
+
+.donvimoc {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 0.65rem;
+}
+
+.motamoc {
+  font-size: 0.95rem;
+}
+
+.moccoanh {
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.khunganhmoc {
+  height: 240px;
+}
+
+.luoilienhe {
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.loimoilienhe {
+  margin: 0 0 1.65rem;
+}
+
+.kenhlienhe {
+  gap: 0.25rem;
+  padding: 0.95rem 0;
+}
+
+.nhankenh {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+#bieumaulienhe {
+  padding: 1.8rem;
+  gap: 1.1rem;
+}
+
+.nhomnhap {
+  gap: 0.38rem;
+}
+
+.nhomnhap input, .nhomnhap textarea {
+  padding: 0.72rem 0.85rem;
+  background: #f6f3ec;
+  transition: border-color 0.24s;
+}
+
+
+.nhomnhap input.oloi, .nhomnhap textarea.oloi {
+  border-color: #b92b1c;
+}
+
+.loinhap {
+  min-height: 1.15rem;
+  font-size: 0.82rem;
+  color: #b92b1c;
+}
+
+.hangguiform {
+  margin: 0.25rem 0 0;
+}
+
+#thongbaothanhcong {
+  display: none;
+  padding: 0.9rem 1rem;
+  background: #e8f3ec;
+  border: 1px solid #1d6b41;
+  color: #1d6b41;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+#thongbaothanhcong.danghien {
+  display: block;
+}
+
+body>footer {
+  border-top: 2px solid #181715;
+  background: #ede7db;
+  padding: 3rem 0;
+}
+
+.luoichantrang {
+  grid-template-columns: 1.1fr 0.85fr 1.3fr auto;
+  gap: 2rem;
+  align-items: start;
+}
+
+.tenchantrang {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem;
+}
+
+.tieudecuoi {
+  font-size: 0.76rem;
+  margin: 0 0 0.75rem;
+}
+
+.danhsachlienketcuoi, .danhsachnguon {
+  gap: 0.45rem;
+  font-size: 0.88rem;
+}
+
+.danhsachlienketcuoi a:hover, .danhsachnguon a:hover {
+  color: #181715;
+  text-decoration: underline;
+}
+
+#nutvedautrang {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 90;
+  display: none;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 0.9rem;
+  background: #181715;
+  color: #f6f3ec;
+  font-size: 0.78rem;
+  transition: background-color 0.24s, color 0.24s, border-color 0.24s;
+}
+
+#nutvedautrang.danghien {
+  display: inline-flex;
+}
+
+body.toi {
+  background: #121210;
+  color: #f2eee6;
+}
+
+body.toi .chisomuc, body.toi .tieudephukhoi, body.toi .manhom, body.toi .nhomthe, body.toi .nhomdialog, body.toi .tieudecuoi, body.toi .kyluong, body.toi .vaitro span, body.toi figcaption, body.toi .mucdokynang, body.toi .donvimoc, body.toi .batbuoc, body.toi .loaimoc, body.toi .theduan:hover .tenduan, body.toi .kenhlienhe a:hover {
+  color: #ec6b43;
+}
+
+body.toi .nhanchiso, body.toi .motahero, body.toi #trangchu dl dt, body.toi .doangioithieu, body.toi .odiemmanh p, body.toi .chuthichtudanhgia, body.toi .minhchungkynang, body.toi .motaduan, body.toi .nguonthe, body.toi .chitietnammuctieu dd, body.toi .motamoc, body.toi .loimoilienhe, body.toi .nhankenh, body.toi .dongnam, body.toi .danhsachlienketcuoi, body.toi .danhsachnguon, body.toi .mucmenu, body.toi .danhsachchuan li span:first-child {
+  color: #aca598;
+}
+
+body.toi .mucmenu:hover, body.toi .mucmenu:focus, body.toi .danhsachlienketcuoi a:hover, body.toi .danhsachnguon a:hover {
+  color: #f2eee6;
+}
+
+body.toi .khoihocvan, body.toi .khoidiemmanh, body.toi .nhomkynang, body.toi .theduan, body.toi #bieumaulienhe, body.toi .khungnoidungdialog {
+  background: #22211e;
+}
+
+body.toi>header, body.toi>footer, body.toi .khunghinhhero, body.toi .khunganhduan, body.toi .khunganhdialog, body.toi .khunganhmoc, body.toi .thongtinphudialog, body.toi .cuoidialog {
+  background: #1b1b18;
+}
+
+body.toi #nutchuyennen:hover, body.toi .nutdongdialog:hover {
+  background: #2c2b27;
+  border-color: #e4ded2;
+}
+
+body.toi>header, body.toi>footer, body.toi .khoihocvan, body.toi .khoidiemmanh, body.toi .nhomkynang, body.toi .theduan, body.toi #bieumaulienhe, body.toi .khunghinhhero, body.toi .khunganhduan, body.toi .khunganhdialog, body.toi .khunganhmoc, body.toi .cuoidialog, body.toi .khuvuc, body.toi #trangchu dl, body.toi .tieudephukhoi, body.toi .danhsachchuan li, body.toi .okynang, body.toi .cuoitheduan, body.toi .mocthoigian, body.toi .danhsachkenh, body.toi .kenhlienhe, body.toi .daudialog, body.toi #nutchuyennen, body.toi .nutloc, body.toi .nutdongdialog, body.toi .nac, body.toi .danhsachcongnghe li, body.toi .nhomnhap input, body.toi .nhomnhap textarea {
+  border-color: #32302b;
+}
+
+body.toi .daunhomkynang, body.toi ol, body.toi .nutvien, body.toi #nutmenumobile, body.toi .sodiemmanh, body.toi .theduan:hover, body.toi .nutloc:hover, body.toi .nhomnhap input:focus, body.toi .nhomnhap textarea:focus, body.toi .khungnoidungdialog {
+  border-color: #e4ded2;
+}
+
+body.toi .nac, body.toi .danhsachcongnghe li, body.toi .nhomnhap input, body.toi .nhomnhap textarea {
+  background: #121210;
+}
+
+body.toi .nac.dat, body.toi .nutloc.dangchon, body.toi .nutnhodau, body.toi #nutvedautrang, body.toi .nutvien:hover {
+  background: #e4ded2;
+  border-color: #e4ded2;
+  color: #121210;
+}
+
+body.toi .nutchinh, body.toi .odiemmuctieu .sodiemmanh, body.toi .nutnhodau:hover, body.toi #nutvedautrang:hover {
+  background: #ec6b43;
+  border-color: #ec6b43;
+  color: #121210;
+}
+
+body.toi .nutchinh:hover {
+  background: #f58663;
+  border-color: #f58663;
+}
+
+body.toi .loinhap {
+  color: #ff7e70;
+}
+
+body.toi .nhomnhap input.oloi, body.toi .nhomnhap textarea.oloi {
+  border-color: #ff7e70;
+}
+
+body.toi #thongbaothanhcong {
+  background: #172b20;
+  border-color: #6bd097;
+  color: #6bd097;
+}
+
+body.toi .loaimoc, body.toi .chuthichtudanhgia, body.toi .thongtinphudialog {
+  border-color: #ec6b43;
+}
+
+body.toi .icongiaodien {
+  width: 9px;
+  height: 9px;
+  margin: 0 3px;
+  background: currentColor;
+  box-shadow: none;
+  outline: 2px dotted currentColor;
+  transform: none;
+}
+
+@media (max-width: 960px) {
+
+  .luoihero, .luoigioithieu, .luoikynang, .luoilienhe, .luoichantrang, .moccoanh {
+    grid-template-columns: 1fr;
+  }
+
+  .tieudekhuvuc {
+    font-size: 2.15rem;
+  }
+
+  h1 {
+    font-size: 3.15rem;
+  }
+
+  .vaitro {
+    font-size: 1.3rem;
+  }
+
+  #trangchu figure {
+    max-width: 500px;
+  }
+
+  .khunghinhhero {
+    height: 360px;
+  }
+
+  #danhsachduan:not(.dangloc) .theduan:first-child {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+
+  #danhsachduan:not(.dangloc) .theduan:first-child .khunganhduan {
+    border-width: 0 0 1px;
+    height: 240px;
+    min-height: 0;
+  }
+
+  .mocthoigian {
+    grid-template-columns: 150px 1fr;
+    gap: 1.25rem;
+  }
+
+  #nutmenumobile {
+    display: inline-flex;
+  }
+
+  #thanhmenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #f6f3ec;
+    border-bottom: 1px solid #181715;
+    padding: 0.75rem 1.25rem 1.25rem;
+    display: none;
+  }
+
+  body.toi #thanhmenu {
+    background: #1b1b18;
+    border-color: #e4ded2;
+  }
+
+  #thanhmenu.damomenu {
+    display: block;
+  }
+
+  #thanhmenu ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .mucmenu {
+    display: block;
+    padding: 0.6rem 0;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .khungbao {
+    width: 94%;
+  }
+
+  .khuvuc {
+    padding: 3.4rem 0;
+  }
+
+  #trangchu {
+    padding: 2.4rem 0 3.4rem;
+  }
+
+  .tieudekhuvuc {
+    font-size: 1.9rem;
+  }
+
+  h1 {
+    font-size: 2.65rem;
+  }
+
+  .vaitro {
+    font-size: 1.18rem;
+  }
+
+  .tenlogo, #nutchuyennen::after, #nutvedautrang span:last-child {
+    display: none;
+  }
+
+  #trangchu dl, .danhsachchuan li, #danhsachduan, .mocthoigian {
+    grid-template-columns: 1fr;
+  }
+
+  #trangchu dl, .mocthoigian {
+    gap: 0.85rem;
+  }
+
+  .danhsachchuan li {
+    gap: 0.2rem;
+  }
+
+  .mocthoigian {
+    padding: 1.5rem 0;
+  }
+
+  #bieumaulienhe {
+    padding: 1.25rem;
+  }
+
+  .tieudechitiet {
+    font-size: 1.35rem;
+  }
+}
